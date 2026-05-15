@@ -1,0 +1,54 @@
+.sessions {
+    padding: 20px;
+}
+
+.sessions__list {
+    padding-block: 10px; 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    width: 100%;
+    justify-content: flex-start
+}
+
+.sessions__card {
+    background-color: var(--color-secondary);
+    width: 260px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    transition: 0.5s;
+}
+
+.sessions__card:hover {
+    background-color: var(--color-primary);
+}
+
+.sessions__card--title {
+    width: 100%;
+    display: flex;
+    font-weight: bold;
+    font-size: 25px;
+    color: var(--color-text);
+}
+
+.sessions__card--hour {
+    display: flex;
+    width: 50%;
+    font-size: 18px;
+    color: gray
+}
+
+.logout {
+    display: flex;
+    padding: 50px 20px 10px 20px;
+    align-items: end;
+    justify-content: end;
+    width: 100%
+}
+
+@media (max-width: 767px) {
+    .sessions__card {
+        width: 100%
+    }
+}

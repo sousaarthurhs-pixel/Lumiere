@@ -1,0 +1,5 @@
+@import "../../global/global.css";
+
+@import "partials/header.css";
+@import "partials/session-Information.css";
+@import "partials/sessions.css";

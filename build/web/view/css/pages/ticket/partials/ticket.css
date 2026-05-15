@@ -1,0 +1,33 @@
+.ticket {
+    max-width: 500px;
+    width: 100%;
+    background-color: var(--color-background);
+}
+
+.ticket__body {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap:20px
+}
+
+.login-singin__header {
+    padding: 10px
+}
+
+.ticket__label {
+    color: var(--color-gray);
+    font-size: 14px
+}
+
+.ticket__value {
+    font-size: 18px
+}
+
+.ticket__btn {
+    display: flex;
+    padding: 50px;
+    width: 100%;
+    align-items: center;
+    justify-content: center
+}

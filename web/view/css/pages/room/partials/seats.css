@@ -1,0 +1,45 @@
+.screen {
+    background: #ccc;
+    color: black;
+    padding: 10px;
+    width: 60%;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+#cinema {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fileira {
+    display: flex;
+}
+
+.assento {
+    width: 35px;
+    height: 35px;
+    margin: 5px;
+    border-radius: 5px;
+    background: #444;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.assento:hover {
+    transform: scale(1.1);
+}
+
+.assento.selecionado {
+    background: #00c853;
+}
+
+.assento.ocupado {
+    background: #d50000;
+    cursor: not-allowed;
+}
+
+.resumo {
+    margin-top: 20px;
+}

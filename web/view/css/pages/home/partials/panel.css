@@ -1,0 +1,29 @@
+.panel {
+    width: 100%;
+    height: 95vh;
+    background-image: url("../../../../image/global/icons/poltronas.webp");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: overlay;
+    display: flex;
+    align-items: center;
+}
+
+.panel__info {
+    margin-inline:30px;
+    width: 500px;
+    background-color: rgba(0, 0, 0, 0.8 );
+    padding: 20px;
+}
+
+.panel__info--span {
+    border-bottom: var(--color-gold-soft) 1px solid;
+    width: 50px;
+    display: flex;
+}
+
+.panel__info--title {
+    color: var(--color-gold-soft);
+}

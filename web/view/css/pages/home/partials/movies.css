@@ -1,0 +1,147 @@
+.movies {
+    flex-wrap: wrap;
+    display:flex;
+    padding: 30px;
+    justify-content: space-between;
+}
+
+.movies__card {
+    background-color: var(--color-secondary);
+    border: 1px solid #2C2C2C;
+    padding: 30px;
+    transition: 0.3s;
+    width: calc(50% - 5px);
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 10px;
+}
+
+.movies__card:hover {
+    border-color: var(--color-gold);
+    transform: translateY(-5px);
+}
+
+.movies__card--image {
+    display: flex;
+    width: 50%;
+}
+
+.movies__info {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.movies__info--type {
+    font-size: 12px;
+    font-weight: bold;
+    color: gray;
+}
+
+.movies__info--title{
+    font-weight: bold;
+}
+
+.movies__info--description {
+    font-size: 15px;
+    color: var(--color-text);
+    text-align: justify;
+        display: -webkit-box;
+    -webkit-line-clamp: 6;       /* Número de linhas antes dos "..." */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.movies__info--hours {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.movies__info--hour {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-gold);
+    font-weight: bold;
+    background-color: var(--color-primary);
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.movies__info--hour:hover {
+    background-color: var(--color-gold);
+    color: var(--color-primary);
+}
+
+.movies__info--button {
+    display: flex;
+    justify-content: start;
+    margin-top: auto;
+}
+
+.movies__info--buttonOutline {
+    font-family: var(--font-body);
+    color: var(--color-gold);
+    text-align: center;
+    padding: 10px;
+    margin-top: 10%;
+    border: var(--color-gold) 2px solid;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movies__info--buttonOutline:hover {
+    background-color: var(--color-gold);
+    color: var(--color-primary);
+}
+
+@media (max-width:1023px) {
+    .movies {
+        flex-direction: column;
+    }
+
+    .movies__card {
+        width: 100%;
+    }
+
+    .movies__card--image {
+        width:35%
+    }
+
+    .movies__info {
+        width: 65%;
+    }
+
+
+}
+
+@media (max-width: 767px) {
+
+    .panel {
+        height: 70vh;
+    }
+    .movies {
+        padding: 10px;
+    }
+
+    .movies__card {
+        padding: 30px 10px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 0;
+    }
+
+    .movies__info {
+        width: 100%;
+    }
+
+    .movies__card--image {
+        width: 90%;
+    }
+}

@@ -1,0 +1,7 @@
+@import "../../global/global.css";
+
+@import "partials/navbar.css";
+@import "partials/panel.css";
+@import "partials/calendar.css";
+@import "partials/movies.css";
+@import "partials/modal.css";

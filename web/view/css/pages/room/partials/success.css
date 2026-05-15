@@ -1,0 +1,26 @@
+.success {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column
+}
+
+.success--title {
+    font-size: 40px
+}
+
+.success__center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center
+}
+
+.success__center--img {
+    width: 250px
+}
+
+.success__btn {
+    padding: 30px 0px
+}

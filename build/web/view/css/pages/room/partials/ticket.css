@@ -1,0 +1,28 @@
+.ticket {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ticket__table--thead {
+    background-color: var(--color-secondary);
+    font-weight: bold;
+}
+
+.ticket__table--td {
+    padding: 5px;
+}
+
+.ticket__table--tbody {
+    background-color: var(--color-gray);
+}
+
+.ticket__table--select {
+    width: 50%;
+    border: 2px solid var(--color-gold-soft);
+    outline: none;
+    padding: 5px;
+    background-color: var(--color-gray);
+    color: white;
+
+}

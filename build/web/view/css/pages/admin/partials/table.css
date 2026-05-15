@@ -1,0 +1,219 @@
+.content__header {
+    width: 100%;
+    padding-inline: 30px;
+}
+
+.content__header--wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.content__buttons {
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+    gap: 30px;
+}
+
+.content__buttons--moreOptions {
+    border: none
+}
+
+.content__main {
+    width: 100%;
+    padding: 10px 30px;
+    height: 100%;
+}
+
+.content__main--wrapper {
+    width: 100%;
+    background-color: var(--color-background);
+    height: 100%;
+}
+
+.session {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+.session__search {
+    width: calc(100% - 60px);
+    display: flex;
+    flex-direction: row;
+}
+
+.session__search--input {
+    font-family: var(--font-body);
+    width: 85%;
+    padding: 10px;
+    outline: none;
+    background-color: transparent;
+    border: 2px solid rgb(66, 66, 66);
+    border-right: none;
+    color: var(--color-text);
+    font-size: 16px;
+}
+
+.session__search--button {
+    font-size: 14px;
+    font-family: var(--font-body);
+    font-weight: bold;
+    width: 15%;
+    padding: 10px;
+    outline: none;
+    background-color: transparent;
+    border: 2px solid rgb(66, 66, 66);
+    border-left: none;
+    color: gray;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    transition: ease-out .2s;
+}
+
+.session__search--button:hover,
+.session__filter--button:hover {
+    background-color: var(--color-gray);
+    color: var(--color-text);
+}
+
+.session__filter {
+    width: 50px;
+    border: 2px solid rgb(66, 66, 66);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.session__filter--button {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+    font-size: 14px;
+    font-weight: bold;
+    transition: ease-out .2s;
+}
+
+@media (max-width: 768px) {
+
+    .content__header--wrapper {
+        align-items: start;
+        flex-direction: column;
+    }
+
+    .content__buttons {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+}
+
+/*########################  Tabela  ##########################################*/
+
+.sessionTwo__content{
+    width: 100%;
+    overflow-x: auto;
+}
+
+.sessionTwo__content--table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--color-secondary);
+}
+
+.sessionTwo__content--th{
+    color: var(--color-gold);
+    font-family: var(--font-title);
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid var(--color-gold);
+}
+
+.sessionTwo__content--td{
+    padding: 12px;
+    border-bottom: 1px solid #2C2C2C;
+}
+
+.sessionTwo__content--tr:hover{
+    background-color: #1f1f1f;
+}
+.actions {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between
+}
+
+
+@media (max-width: 768px){
+
+    .sessionTwo__content--thead{
+        display:none;
+    }
+    .sessionTwo__content--tbody{
+        background-color: var(--color-background)
+    }
+    .sessionTwo__content--table,
+    .sessionTwo__content--tbody,
+    .sessionTwo__content--tr,
+    .sessionTwo__content--td{
+        display:block;
+        width:100%;
+    }
+
+    .sessionTwo__content--tr{
+        margin-bottom:15px;
+        padding:15px;
+        border:1px solid #2C2C2C;
+        background-color: var(--color-secondary);
+    }
+
+    .sessionTwo__content--td{
+        text-align:right;
+        padding-left:50%;
+        position:relative;
+    }
+
+    .sessionTwo__content--td::before{
+        position:absolute;
+        left:10px;
+        width:45%;
+        text-align:left;
+        font-weight:bold;
+        color:var(--color-gold);
+    }
+
+
+
+    .sessionTwo__content--td:nth-of-type(1)::before{
+        content:"ID";
+    }
+    .sessionTwo__content--td:nth-of-type(2)::before{
+        content:"Nome";
+    }
+    .sessionTwo__content--td:nth-of-type(3)::before{
+        content:"Nascimento";
+    }
+    .sessionTwo__content--td:nth-of-type(4)::before{
+        content:"Telefone";
+    }
+    .sessionTwo__content--td:nth-of-type(5)::before{
+        content:"Email";
+    }
+    .sessionTwo__content--td:nth-of-type(6)::before{
+        content:"Tipo";
+    }
+    .sessionTwo__content--td:nth-of-type(7)::before{
+        content:"Ações";
+    }
+}

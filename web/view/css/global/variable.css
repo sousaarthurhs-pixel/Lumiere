@@ -1,0 +1,16 @@
+:root {
+    --color-primary: #000000;
+    --color-secondary: #1A1A1A;
+    --color-background: #0F0F0F;
+    --color-gold: #C6A75E;
+    --color-gold-soft: #E5C07B;
+    --color-text: #F1E9DA;
+    --color-gray: #424242;
+    --color-gray-soft: #212121;
+    --color-red: #a94442;
+
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'Raleway', sans-serif;
+    
+    --font-small: 14px;
+}

@@ -1,0 +1,6 @@
+@import "../../global/global.css";
+
+@import "partials/banner.css";
+@import "partials/movieData.css";
+@import "partials/week.css";
+@import "partials/room.css";

@@ -1,0 +1,31 @@
+.room {
+    padding: 10px 30px 30px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.room__session{
+    display: flex;
+    flex-direction: row;
+}
+
+.room__session--link {
+    font-size: 20px;
+    padding: 8px 10px;
+    color: var(--color-primary);
+    background-color: var(--color-gold);
+    transition: 0.2s ease-in-out;
+    font-weight: bold
+}
+
+.room__session--link:hover {
+    background-color: var(--color-gold-soft);
+}
+
+@media (max-width: 840px) {
+
+    .room {
+        padding-inline: 10px;
+
+    }
+}

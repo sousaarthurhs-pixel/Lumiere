@@ -1,0 +1,12 @@
+@import "../../global/global.css";
+
+@import "partials/navbar.css";
+@import "partials/overlay.css";
+@import "partials/main.css";
+@import "partials/dashboard.css";
+@import "partials/table.css";
+
+nav {
+    position: fixed;
+}
+
